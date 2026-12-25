@@ -45,7 +45,7 @@ Ensure the PostgreSQL database from `DATABASE_URL` exists and is accessible.
 Start the Streamlit interface:
 
 ```powershell
-streamlit run frontend.py
+streamlit run frontend.py --server.address=0.0.0.0 --server.port=$PORT --server.headless=true
 ```
 
 Or run the command-line interface:
